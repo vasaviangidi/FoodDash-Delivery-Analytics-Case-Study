@@ -1,6 +1,5 @@
 # FoodDash-Delivery-Analytics-Case-Study
 Business Analytics Case Study on Food Delivery Performance Analysis
-# FoodDash – Food Delivery Performance Analysis
 
 ## Project Overview
 A business analytics case study focused on understanding food delivery operations, identifying performance gaps, and improving customer experience through data-driven insights.
